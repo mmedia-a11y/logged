@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Response recorded — Motion Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B0A1F;
+    --panel:#141327;
+    --purple:#7C3AED;
+    --indigo:#4F46E5;
+    --blue:#2563EB;
+    --ink:#FFFFFF;
+    --muted:#A6A2C0;
+    --dim:#6E6A87;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0;
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 600px at 50% -10%, rgba(124,58,237,0.28), transparent 60%),
+      radial-gradient(900px 500px at 90% 110%, rgba(37,99,235,0.20), transparent 55%),
+      var(--navy);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .card{
+    position:relative;
+    width:100%;
+    max-width:440px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:22px;
+    padding:48px 40px 34px;
+    text-align:center;
+    box-shadow:0 30px 70px rgba(0,0,0,0.45);
+    overflow:hidden;
+    animation:rise .7s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .card::before{
+    content:"";
+    position:absolute; inset:0 0 auto 0; height:4px;
+    background:linear-gradient(90deg,var(--purple),var(--indigo),var(--blue));
+  }
+
+  .mark{width:92px;height:92px;margin:0 auto 26px;display:block;}
+  .ring{
+    fill:none; stroke:url(#g); stroke-width:5; stroke-linecap:round;
+    stroke-dasharray:283; stroke-dashoffset:283;
+    animation:ring .8s .15s ease forwards;
+  }
+  .tick{
+    fill:none; stroke:#fff; stroke-width:6; stroke-linecap:round; stroke-linejoin:round;
+    stroke-dasharray:48; stroke-dashoffset:48;
+    animation:tick .4s .75s cubic-bezier(.6,0,.3,1) forwards;
+  }
+
+  h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:30px;
+    letter-spacing:-0.02em;
+    margin:0 0 12px;
+  }
+  .sub{
+    font-size:15.5px;
+    line-height:1.6;
+    color:var(--muted);
+    margin:0 auto 8px;
+    max-width:330px;
+  }
+  .close{
+    font-size:13px;
+    color:var(--dim);
+    margin:14px 0 0;
+  }
+
+  .brand{
+    margin-top:34px;
+    padding-top:22px;
+    border-top:1px solid rgba(255,255,255,0.07);
+  }
+  .wordmark{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:#fff;
+  }
+  .wordmark span{color:#8B7BF0;}
+  .slogan{
+    display:block;
+    margin-top:7px;
+    font-size:12.5px;
+    font-style:italic;
+    color:var(--dim);
+  }
+
+  @keyframes rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+  @keyframes ring{to{stroke-dashoffset:0;}}
+  @keyframes tick{to{stroke-dashoffset:0;}}
+
+  @media (prefers-reduced-motion:reduce){
+    .card{animation:none;}
+    .ring,.tick{animation:none;stroke-dashoffset:0;}
+  }
+</style>
+</head>
+<body>
+  <main class="card" role="status" aria-live="polite">
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#7C3AED"/>
+          <stop offset="0.55" stop-color="#4F46E5"/>
+          <stop offset="1" stop-color="#2563EB"/>
+        </linearGradient>
+      </defs>
+      <circle class="ring" cx="50" cy="50" r="45"/>
+      <path class="tick" d="M32 51 L45 64 L69 38"/>
+    </svg>
+
+    <h1>That&rsquo;s logged</h1>
+    <p class="sub">Thanks &mdash; your response has been recorded and everything&rsquo;s updated on our side. There&rsquo;s nothing else you need to do.</p>
+    <p class="close">You can safely close this tab.</p>
+
+    <div class="brand">
+      <span class="wordmark">Motion<span>&nbsp;Media</span></span>
+      <span class="slogan">We bring constant motion to your unpredictable calendar.</span>
+    </div>
+  </main>
+</body>
+</html>
